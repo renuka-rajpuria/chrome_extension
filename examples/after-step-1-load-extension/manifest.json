@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Joyscroller Lite",
+  "version": "1.0.0",
+  "description": "A simple bookmark manager extension built during the workshop.",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": ["storage"]
+}

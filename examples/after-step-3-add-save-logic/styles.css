@@ -1,0 +1,82 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  width: 360px;
+  min-height: 420px;
+  font-family: Arial, sans-serif;
+  background: #f7f9fb;
+  color: #102a43;
+}
+
+.app { padding: 16px; }
+
+header h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+header p {
+  margin: 6px 0 16px;
+  color: #52606d;
+  font-size: 14px;
+}
+
+.form-card {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+label {
+  font-weight: 700;
+  font-size: 13px;
+}
+
+input {
+  width: 100%;
+  border: 1px solid #bcccdc;
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 14px;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 11px;
+  background: #222222;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.bookmark-section h2 {
+  font-size: 18px;
+  margin: 0 0 10px;
+}
+
+#bookmarks-list {
+  border: 1px solid #d9e2ec;
+  border-radius: 8px;
+  background: white;
+  padding: 12px;
+  min-height: 70px;
+}
+
+.empty-state {
+  margin: 0;
+  color: #6b7280;
+}
+
+
+.bookmark-item {
+  display: block;
+  margin-bottom: 8px;
+  color: #2563eb;
+  font-weight: 700;
+  text-decoration: none;
+  word-break: break-word;
+}
+
+.bookmark-item:hover { text-decoration: underline; }

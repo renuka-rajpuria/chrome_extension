@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Joyscroller Lite</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>Joyscroller Lite</h1>
+      <p>Save a bookmark for later.</p>
+    </header>
+
+    <section class="form-card">
+      <label for="bookmark-title">Bookmark Title</label>
+      <input id="bookmark-title" type="text" placeholder="Example: My favorite article" />
+
+      <label for="bookmark-url">Bookmark URL</label>
+      <input id="bookmark-url" type="url" placeholder="https://example.com" />
+
+      <button id="save-bookmark">Save Bookmark</button>
+    </section>
+
+    <section class="bookmark-section">
+      <h2>Saved Bookmarks</h2>
+      <div id="bookmarks-list">
+        <p class="empty-state">No bookmarks saved yet.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>
